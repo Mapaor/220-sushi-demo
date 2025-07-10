@@ -1,0 +1,14 @@
+/* Footer styles */
+.footerSection {
+  background: linear-gradient(135deg, #1a1a1a 0%, #000 100%);
+  color: white;
+  text-align: center;
+  padding: 3rem 2rem;
+  border-top: 3px solid #8b4513;
+}
+
+.footerText {
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+}

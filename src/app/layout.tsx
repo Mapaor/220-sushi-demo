@@ -3,6 +3,7 @@ import './globals.css'
 import { ReactNode } from 'react'
 
 export const metadata = {
+  metadataBase: new URL('https://umi-sushi.com'),
   title: 'Umi Sushi | 海鮨',
   description: 'Umi Sushi is a Japanese traditional sushi restaurant in Vancouver.',
   openGraph: {
@@ -10,7 +11,7 @@ export const metadata = {
     url: 'https://eastend-street.github.io/umi-sushi',
     type: 'website',
     description: 'Umi Sushi is a Japanese traditional sushi restaurant in Vancouver.',
-    images: ['/images/ogp-image.png'],
+    images: ['/ogp-image.png'],
     siteName: 'Umi Sushi | 海鮨 -Japanese traditional sushi restaurant-',
     locale: 'en_CA'
   },

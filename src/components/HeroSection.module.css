@@ -1,0 +1,40 @@
+/* Hero section styles */
+.heroSection {
+  height: 100vh;
+  background-attachment: fixed;
+}
+
+.heroOverlay {
+  background: linear-gradient(
+    135deg, 
+    rgba(0,0,0,0.4) 0%, 
+    rgba(20,20,20,0.6) 50%, 
+    rgba(0,0,0,0.4) 100%
+  );
+}
+
+.heroContent {
+  text-align: center;
+  color: white;
+}
+
+.heroSubtitle {
+  font-size: 1.3rem;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  margin-top: 1.5rem;
+  opacity: 0.9;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .heroSubtitle {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroSubtitle {
+    font-size: 1rem;
+  }
+}
