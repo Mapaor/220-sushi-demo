@@ -3,7 +3,7 @@ import './globals.css'
 import { ReactNode } from 'react'
 
 export const metadata = {
-  metadataBase: new URL('https://umi-sushi.com'),
+  metadataBase: new URL('https://sushi-demo.vercel.app'),
   title: '220 Sushi',
   description: '220 Sushi és un restaurant de sushi tradicional situat a Sant Feliu de Guíxols.',
   openGraph: {
@@ -11,7 +11,7 @@ export const metadata = {
     url: 'https://sushi-demo.vercel.app',
     type: 'website',
     description: '220 Sushi és un restaurant de sushi tradicional situat a Sant Feliu de Guíxols.',
-    images: ['/ogp-image.png'],
+    images: ['/logo.png'],
     siteName: '220 Sushi',
     locale: 'en_CA'
   },

@@ -1,7 +1,7 @@
 /* About section styles */
 .aboutSection {
-  background: #fafafa;
-  border-top: 1px solid #e0e0e0;
+  background: #ffffff;
+  border-top: 1px solid rgba(220, 38, 38, 0.1);
 }
 
 .sectionContainer {
@@ -27,7 +27,7 @@
   transform: translateX(-50%);
   width: 80px;
   height: 2px;
-  background: linear-gradient(90deg, transparent, #8b4513, transparent);
+  background: #dc2626;
 }
 
 .aboutGrid {
@@ -46,8 +46,8 @@
   max-width: 400px;
   height: 400px;
   object-fit: cover;
-  border: 5px solid #8b4513;
-  filter: sepia(10%);
+  border: 2px solid #dc2626;
+  filter: none;
 }
 
 .aboutContent {
@@ -58,7 +58,7 @@
   display: flex;
   align-items: center;
   margin-bottom: 2rem;
-  border-bottom: 1px solid #d0d0d0;
+  border-bottom: 1px solid rgba(220, 38, 38, 0.2);
   padding-bottom: 1rem;
 }
 
@@ -70,14 +70,14 @@
 
 .aboutTitle {
   font-size: 2rem;
-  color: #2c3e50;
-  font-weight: 300;
+  color: #000000;
+  font-weight: 400;
 }
 
 .aboutText {
   font-size: 1.1rem;
   line-height: 1.8;
-  color: #555;
+  color: #4b5563;
   text-align: justify;
 }
 

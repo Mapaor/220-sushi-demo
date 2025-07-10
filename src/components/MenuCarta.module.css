@@ -1,0 +1,225 @@
+/* MenuCarta Component Styles */
+.menuContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: white;
+  font-family: 'Courier New', monospace;
+}
+
+.headerTitle {
+  color: #dc2626;
+  font-size: 2.0rem;
+  font-weight: bold;
+  margin-bottom: 3rem;
+  letter-spacing: 0.6em;
+  text-align: center;
+  text-shadow: none;
+}
+
+/* Two column layout with constrained width */
+.twoColumnGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 4rem;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section {
+  max-width: 100%;
+}
+
+.sectionTitle {
+  color: #dc2626;
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #dc2626;
+  padding-bottom: 0.25rem;
+  display: inline-block;
+}
+
+.subsectionTitle {
+  color: #dc2626;
+  font-size: 1.125rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  margin-top: 2rem;
+  border-bottom: 1px solid #dc2626;
+  padding-bottom: 0.25rem;
+  display: inline-block;
+}
+
+.menuItems {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.menuItem {
+  margin-bottom: 1rem;
+}
+
+.itemHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.25rem;
+}
+
+.itemName {
+  font-weight: bold;
+  color: black;
+  display: flex;
+  align-items: center;
+}
+
+.starIcon {
+  color: #dc2626;
+  margin-right: 0.5rem;
+}
+
+.itemPrice {
+  font-weight: bold;
+  color: black;
+  flex-shrink: 0;
+}
+
+.itemDescription {
+  color: #6b7280;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.itemNote {
+  color: #9ca3af;
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+/* Full width sections with constrained content */
+.fullWidthSection {
+  margin-bottom: 4rem;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.sushiGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.sushiSubsection {
+  margin-bottom: 3rem;
+}
+
+.simpleMenuItems {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.simpleItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.simpleItemName {
+  font-weight: bold;
+  color: black;
+}
+
+.simpleItemPrice {
+  font-weight: bold;
+  color: black;
+}
+
+/* Uramakis and other complex sections */
+.complexGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem 2rem;
+}
+
+.complexItem {
+  margin-bottom: 1rem;
+}
+
+/* Footer note */
+.footerNote {
+  border-top: 1px solid #d1d5db;
+  padding-top: 1.5rem;
+  font-size: 0.875rem;
+  color: #6b7280;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footerNoteMain {
+  margin-bottom: 0.5rem;
+}
+
+.footerNoteStar {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.footerNoteSmall {
+  font-size: 0.75rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .menuContainer {
+    padding: 1rem;
+  }
+  
+  .twoColumnGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: none;
+  }
+  
+  .sushiGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .complexGrid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .headerTitle {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .sectionTitle {
+    font-size: 1.125rem;
+  }
+  
+  .itemHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .menuContainer {
+    padding: 0.75rem;
+  }
+  
+  .twoColumnGrid,
+  .sushiGrid,
+  .complexGrid {
+    gap: 1.5rem;
+  }
+}

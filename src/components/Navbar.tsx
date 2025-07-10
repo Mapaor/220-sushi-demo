@@ -2,11 +2,14 @@
 
 import Image from 'next/image'
 import { useState, useEffect } from 'react'
+import { useRouter, usePathname } from 'next/navigation'
 import styles from './Navbar.module.css'
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false)
+  const router = useRouter()
+  const pathname = usePathname()
 
   useEffect(() => {
     const handleScroll = () => {
@@ -20,9 +23,16 @@ export default function Navbar() {
   const closeMenu = () => setIsMenuOpen(false)
 
   const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId)
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' })
+    // Check if we're on the homepage
+    if (pathname === '/') {
+      // We're on the homepage, scroll to the section
+      const element = document.getElementById(sectionId)
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' })
+      }
+    } else {
+      // We're on a subpage, navigate to homepage with anchor
+      router.push(`/#${sectionId}`)
     }
     closeMenu()
   }
@@ -31,28 +41,37 @@ export default function Navbar() {
     { id: 'home', label: 'Inici' },
     { id: 'menu', label: 'Menú' },
     { id: 'about', label: 'Sobre nosaltres' },
-    { id: 'events', label: 'Esdeveniments' },
-    { id: 'location', label: 'Ubicació' },
+    { id: 'process', label: 'Elaboració' },
+    { id: 'contact', label: 'Contacte' },
   ]
 
   return (
-    <header className={`bg-black text-white sticky top-0 z-50 ${styles.navbar} ${isScrolled ? styles.scrolled : ''}`}>
+    <header className={`bg-white text-black border-b border-gray-200 sticky top-0 z-50 ${styles.navbar} ${isScrolled ? styles.scrolled : ''}`}>
       <div className="flex items-center justify-between h-full px-8 max-w-7xl mx-auto">
         {/* Logo area */}
-        <div 
-          className={`flex items-center ${styles.logoContainer}`}
+        <button
+          className={`flex items-center gap-3 focus:outline-none ${styles.logoContainer}`}
           onClick={() => scrollToSection('home')}
+          aria-label="Torna a l'inici"
+          style={{ background: 'none', border: 'none', padding: 0, cursor: 'pointer' }}
         >
-          <Image 
-            src="/umi-sushi.png" 
-            alt="220 Sushi logo" 
-            width={40} 
-            height={40} 
-            className={`${styles.logoSize} mr-4`}
-            priority
-          />
-          <span>220 Sushi</span>
-        </div>
+          <span className="text-xl font-bold tracking-tight text-gray-800 select-none">
+            220
+          </span>
+          <span className="rounded-full overflow-hidden border border-gray-300 shadow-sm bg-white">
+            <Image
+              src="/logo.jpg"
+              alt="220 Sushi logo"
+              width={44}
+              height={44}
+              className={styles.logoSize}
+              priority
+            />
+          </span>
+          <span className="text-xl font-bold tracking-tight text-gray-800 select-none">
+            Sushi
+          </span>
+        </button>
 
         {/* Desktop Navigation - Always visible on large screens */}
         <nav className={styles.desktopNav}>

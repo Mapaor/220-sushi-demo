@@ -1,10 +1,10 @@
 /* Footer styles */
 .footerSection {
-  background: linear-gradient(135deg, #1a1a1a 0%, #000 100%);
-  color: white;
+  background: #ffffff;
+  color: #4b5563;
   text-align: center;
   padding: 3rem 2rem;
-  border-top: 3px solid #8b4513;
+  border-top: 1px solid rgba(220, 38, 38, 0.2);
 }
 
 .footerText {

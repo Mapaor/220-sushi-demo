@@ -2,8 +2,8 @@ import Navbar from '@/components/Navbar'
 import HeroSection from '@/components/HeroSection'
 import MenuSection from '@/components/MenuSection'
 import AboutSection from '@/components/AboutSection'
-import EventsSection from '@/components/EventsSection'
-import LocationSection from '@/components/LocationSection'
+import ProcessSection from '@/components/ProcessSection'
+import ContactSection from '@/components/ContactSection'
 import Footer from '@/components/Footer'
 
 export default function Home() {
@@ -13,8 +13,8 @@ export default function Home() {
       <HeroSection />
       <MenuSection />
       <AboutSection />
-      <EventsSection />
-      <LocationSection />
+      <ProcessSection />
+      <ContactSection />
       <Footer />
     </div>
   )

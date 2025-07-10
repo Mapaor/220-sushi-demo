@@ -10,7 +10,7 @@ export default function AboutSection() {
           {/* Image area */}
           <div className={styles.aboutImageContainer}>
             <Image 
-              src="/sushi-chef.jpeg" 
+              src="/preparation.jpg" 
               alt="Mestre xef de sushi a 220 Sushi" 
               width={400} 
               height={400} 
@@ -22,13 +22,13 @@ export default function AboutSection() {
           <div className={styles.aboutContent}>
             <div className={styles.aboutHeader}>
               <Image 
-                src="/logo-black-umi-sushi.png" 
+                src="/logo.jpg" 
                 alt="220 Sushi logo" 
                 width={64} 
                 height={64} 
                 className={styles.aboutLogoSize}
               />
-              <h3 className={styles.aboutTitle}>Umi Sushi 海鮨</h3>
+              <h3 className={styles.aboutTitle}>220 Sushi</h3>
             </div>
             <p className={styles.aboutText}>
               220 Sushi és un restaurant tradicional japonès de sushi a Sant Feliu de Guíxols.

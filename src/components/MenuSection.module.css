@@ -16,49 +16,34 @@
   transform: translateX(-50%);
   width: 80px;
   height: 2px;
-  background: linear-gradient(90deg, transparent, #8b4513, transparent);
+  background: #dc2626;
 }
 
 /* Menu section styles */
 .menuSection {
-  background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
+  background: #ffffff;
+  color: #000000;
+}
+
+.menuButton {
+  display: block;
+  margin: 3rem auto 0;
+  padding: 1rem 2rem;
+  background: #dc2626;
   color: white;
-}
-
-.menuGrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 3rem;
-  padding: 2rem 0;
-}
-
-.menuItem {
-  text-align: center;
-  transition: transform 0.3s ease;
-}
-
-.menuItem:hover {
-  transform: translateY(-5px);
-}
-
-.menuItemTitle {
-  font-size: 1.4rem;
-  margin-bottom: 1.5rem;
-  color: #f4f4f4;
-  font-weight: 300;
+  border: none;
+  border-radius: 0.3rem;
+  font-size: 1.1rem;
+  font-weight: 400;
   letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Georgia', 'Times New Roman', serif;
 }
 
-.menuImage {
-  width: 100%;
-  height: 250px;
-  object-fit: cover;
-  border: 3px solid #8b4513;
-  transition: border-color 0.3s ease;
-}
-
-.menuItem:hover .menuImage {
-  border-color: #cd853f;
+.menuButton:hover {
+  background: #000000;
+  transform: translateY(-2px);
 }
 
 /* Mobile responsive */

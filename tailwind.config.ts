@@ -9,22 +9,17 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        'serif': ['Georgia', 'Times New Roman', 'serif'],
+        'mono': ['"Lucida Console"', 'Monaco', 'monospace'],
       },
       colors: {
-        'sushi-red': '#8B0000',
-        'sushi-gold': '#FFD700',
-        'warm-gray': '#F5F5F0',
-      },
-      backgroundImage: {
-        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-        'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-      },
-      borderWidth: {
-        '3': '3px',
+        'red-accent': '#dc2626',
+        'black-text': '#000000',
+        'gray-description': '#4b5563',
+        'light-gray': '#6b7280',
+        'background-white': '#ffffff',
       },
     },
   },
-  plugins: [],
 }
+
 export default config
