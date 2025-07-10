@@ -4,29 +4,29 @@ import styles from './EventsSection.module.css'
 export default function EventsSection() {
   const events = [
     {
-      title: 'Preparation Workshop',
+      title: 'Taller de Preparació',
       image: '/sushi-preparation.jpg',
-      alt: 'Sushi preparation workshop - learn traditional techniques',
-      description: 'In this unique event, we are going to learn how to choose the freshest ingredients. We are also going to teach how is the best way to cut the fish. In the end, we provide you with the best way to seasoning.'
+      alt: 'Taller de preparació de sushi - aprèn tècniques tradicionals',
+      description: 'En aquest esdeveniment únic, aprendrem com escollir els ingredients més frescos. També ensenyarem quina és la millor manera de tallar el peix. Al final, us proporcionem la millor manera de condimentar.'
     },
     {
-      title: 'Plating Workshop',
+      title: 'Taller de Presentació',
       image: '/plating.jpg',
-      alt: 'Sushi plating workshop - art of presentation',
-      description: 'On this event, we are going to learn together how to plate your dish. What plate to use, how to arrange food on the plate and more incredible tips on designing the plate not only to provide food but create an entire experience about Japanese food and culture.'
+      alt: 'Taller de presentació de sushi - art de la presentació',
+      description: 'En aquest esdeveniment, aprendrem junts com presentar el vostre plat. Quin plat utilitzar, com col·locar el menjar al plat i més consells increïbles per dissenyar el plat no només per proporcionar menjar sinó crear una experiència completa sobre la cultura i el menjar japonès.'
     },
     {
-      title: 'Serving Workshop',
+      title: 'Taller de Servei',
       image: '/Serving.jpg',
-      alt: 'Traditional Japanese serving workshop',
-      description: 'On these events, we are going to teach you how to create an environment that shows a few Japanese traditions and cultures for customers.'
+      alt: 'Taller de servei tradicional japonès',
+      description: 'En aquests esdeveniments, us ensenyarem com crear un ambient que mostri algunes tradicions i cultures japoneses per als clients.'
     }
   ]
 
   return (
     <section id="events" className={`${styles.eventsSection} min-h-screen`}>
       <div className={styles.sectionContainer}>
-        <h2 className={styles.sectionTitle}>Events</h2>
+        <h2 className={styles.sectionTitle}>Esdeveniments</h2>
         <div className={styles.eventsGrid}>
           {events.map((event, index) => (
             <div key={index} className={styles.eventCard}>

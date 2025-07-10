@@ -28,11 +28,11 @@ export default function Navbar() {
   }
 
   const navItems = [
-    { id: 'home', label: 'Home' },
-    { id: 'menu', label: 'Menu' },
-    { id: 'about', label: 'About' },
-    { id: 'events', label: 'Events' },
-    { id: 'location', label: 'Location' },
+    { id: 'home', label: 'Inici' },
+    { id: 'menu', label: 'Menú' },
+    { id: 'about', label: 'Sobre nosaltres' },
+    { id: 'events', label: 'Esdeveniments' },
+    { id: 'location', label: 'Ubicació' },
   ]
 
   return (
@@ -45,13 +45,13 @@ export default function Navbar() {
         >
           <Image 
             src="/umi-sushi.png" 
-            alt="Umi Sushi logo" 
+            alt="220 Sushi logo" 
             width={40} 
             height={40} 
             className={`${styles.logoSize} mr-4`}
             priority
           />
-          <span>Umi Sushi 海鮨</span>
+          <span>220 Sushi</span>
         </div>
 
         {/* Desktop Navigation - Always visible on large screens */}
@@ -75,7 +75,7 @@ export default function Navbar() {
           <button 
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             className={`${styles.hamburger} ${isMenuOpen ? styles.active : ''}`}
-            aria-label="Toggle navigation menu"
+            aria-label="Alternar menú de navegació"
           >
             <span className={styles.hamburgerLine}></span>
             <span className={styles.hamburgerLine}></span>
@@ -94,11 +94,11 @@ export default function Navbar() {
           />
           <div className={`${styles.mobileMenu} ${isMenuOpen ? styles.open : ''}`}>
             <div className={styles.mobileMenuHeader}>
-              <span className={styles.mobileMenuTitle}>Navigation</span>
+              <span className={styles.mobileMenuTitle}>Navegació</span>
               <button 
                 onClick={closeMenu}
                 className={styles.closeButton}
-                aria-label="Close menu"
+                aria-label="Tancar menú"
               >
                 ×
               </button>

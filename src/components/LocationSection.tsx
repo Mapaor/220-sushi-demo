@@ -4,7 +4,7 @@ export default function LocationSection() {
   return (
     <section id="location" className={`${styles.locationSection} min-h-screen`}>
       <div className={styles.sectionContainer}>
-        <h2 className={`${styles.sectionTitle} text-black`}>Location</h2>
+        <h2 className={`${styles.sectionTitle} text-black`}>Ubicació</h2>
         <div className={styles.locationGrid}>
           {/* Map area */}
           <div className={styles.mapContainer}>
@@ -13,48 +13,48 @@ export default function LocationSection() {
               className={styles.mapIframe}
               allowFullScreen
               loading="lazy"
-              title="Umi Sushi Location Map"
+              title="Mapa d'ubicació d'Umi Sushi"
             ></iframe>
           </div>
 
           {/* Info area */}
           <div className={styles.locationInfo}>
             <div className={styles.infoGrid}>
-              {/* Hours */}
+              {/* Horaris */}
               <div className={styles.infoItem}>
-                <h3 className={styles.infoTitle}>Hours</h3>
+                <h3 className={styles.infoTitle}>Horaris</h3>
                 <p className={styles.infoText}>10:30 am ~ 1:00 pm (L.O 12:30 pm)</p>
                 <p className={styles.infoText}>6:30 pm ~ 11:00 pm (L.O 10:30 pm)</p>
               </div>
 
-              {/* Access */}
+              {/* Accés */}
               <div className={styles.infoItem}>
-                <h3 className={styles.infoTitle}>Access</h3>
+                <h3 className={styles.infoTitle}>Accés</h3>
                 <p className={styles.infoText}>
-                  3 min by foot from Granville station or Vancouver City Centre station
+                  10 min a peu de l&apos;estació de busos de Sant Feliu de Guíxols.
                 </p>
               </div>
 
-              {/* Regular Holiday */}
+              {/* Vacances regulars */}
               <div className={styles.infoItem}>
-                <h3 className={styles.infoTitle}>Regular Holiday</h3>
-                <p className={styles.infoText}>Tuesday</p>
-                <p className={styles.infoText}>Six days a week</p>
-                <p className={styles.infoText}>Closed during new year and end of year</p>
-                <p className={styles.infoText}>The exact dates will be advised</p>
+                <h3 className={styles.infoTitle}>Vacances regulars</h3>
+                <p className={styles.infoText}>Dimarts</p>
+                <p className={styles.infoText}>Sis dies a la setmana</p>
+                <p className={styles.infoText}>Tancat durant any nou i final d&apos;any</p>
+                <p className={styles.infoText}>Les dates exactes seran comunicades</p>
               </div>
 
-              {/* Seats */}
+              {/* Places */}
               <div className={styles.infoItem}>
-                <h3 className={styles.infoTitle}>Seats</h3>
-                <p className={styles.infoText}>Counter: 11 seats</p>
-                <p className={styles.infoText}>2 private rooms (2-5 people)</p>
+                <h3 className={styles.infoTitle}>Places</h3>
+                <p className={styles.infoText}>Barra: 11 places</p>
+                <p className={styles.infoText}>2 sales privades (2-5 persones)</p>
               </div>
 
-              {/* Address */}
+              {/* Adreça */}
               <div className={`${styles.infoItem} ${styles.addressItem}`}>
-                <h3 className={styles.infoTitle}>Address</h3>
-                <p className={styles.infoText}>811 Granville St, Vancouver, BC, V6Z 1K3</p>
+                <h3 className={styles.infoTitle}>Adreça</h3>
+                <p className={styles.infoText}>220, Carrer Major, Sant Feliu de Guíxols</p>
               </div>
             </div>
           </div>
