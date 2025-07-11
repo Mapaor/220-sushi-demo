@@ -113,7 +113,6 @@ export default function Navbar() {
           />
           <div className={`${styles.mobileMenu} ${isMenuOpen ? styles.open : ''}`}>
             <div className={styles.mobileMenuHeader}>
-              <span className={styles.mobileMenuTitle}>Navegació</span>
               <button 
                 onClick={closeMenu}
                 className={styles.closeButton}

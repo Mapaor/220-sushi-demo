@@ -2,39 +2,114 @@
 .heroSection {
   height: 100vh;
   background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .heroOverlay {
   background: linear-gradient(
     135deg, 
-    rgba(255,255,255,0.85) 0%, 
-    rgba(255,255,255,0.9) 50%, 
-    rgba(255,255,255,0.85) 100%
+    rgba(0, 0, 0, 0.3) 0%, 
+    rgba(0, 0, 0, 0.1) 50%, 
+    rgba(0, 0, 0, 0.2) 100%
   );
 }
 
 .heroContent {
   text-align: center;
-  color: #000000;
+  max-width: 800px;
+  padding: 2rem;
+}
+
+.heroTextWrapper {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 3rem 2.5rem;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.heroTitle {
+  font-size: 4rem;
+  font-weight: 300;
+  color: #1a1a1a;
+  margin-bottom: 0;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.heroDivider {
+  width: 80px;
+  height: 2px;
+  background: #dc2626;
+  margin: 1.5rem auto;
 }
 
 .heroSubtitle {
   font-size: 1.3rem;
   font-weight: 300;
+  color: #2a2a2a;
   letter-spacing: 0.08em;
-  margin-top: 1.5rem;
-  opacity: 0.8;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.heroLocation {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #666;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 0.5rem;
 }
 
 /* Mobile responsive */
 @media (max-width: 768px) {
+  .heroContent {
+    padding: 1rem;
+  }
+  
+  .heroTextWrapper {
+    padding: 2rem 1.5rem;
+  }
+  
+  .heroTitle {
+    font-size: 2.8rem;
+  }
+  
   .heroSubtitle {
     font-size: 1.1rem;
+  }
+  
+  .heroLocation {
+    font-size: 0.9rem;
   }
 }
 
 @media (max-width: 480px) {
+  .heroTextWrapper {
+    padding: 1.5rem 1rem;
+  }
+  
+  .heroTitle {
+    font-size: 2.2rem;
+    letter-spacing: 0.1em;
+  }
+  
   .heroSubtitle {
     font-size: 1rem;
+  }
+  
+  .heroLocation {
+    font-size: 0.8rem;
+  }
+  
+  .heroDivider {
+    width: 60px;
+    margin: 1rem auto;
   }
 }

@@ -81,7 +81,7 @@ export default function ContactSection() {
             <div className={styles.contactItem}>
               <h3 className={styles.contactTitle}>Telèfon</h3>
               <p className={styles.contactText}>
-                <a href="tel:+34972820347">+34 972 82 03 47</a>
+                <a href="tel:+34972820347">+34 683 55 79 56</a>
               </p>
             </div>
             

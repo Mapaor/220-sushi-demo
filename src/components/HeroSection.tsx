@@ -9,8 +9,12 @@ export default function HeroSection() {
     >
       <div className={`absolute inset-0 ${styles.heroOverlay}`}></div>
       <div className={`relative z-10 ${styles.heroContent}`}>
-        <h1 className="text-black">220 Sushi</h1>
-        <p className={`${styles.heroSubtitle} text-gray-600`}>Restaurant de sushi tradicional a Sant Feliu de Guíxols</p>
+        <div className={styles.heroTextWrapper}>
+          <h1 className={styles.heroTitle}>220 Sushi</h1>
+          <div className={styles.heroDivider}></div>
+          <p className={styles.heroSubtitle}>Restaurant de sushi tradicional</p>
+          <p className={styles.heroLocation}>Sant Feliu de Guíxols</p>
+        </div>
       </div>
     </section>
   )
