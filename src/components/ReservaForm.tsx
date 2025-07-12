@@ -1,15 +1,97 @@
+'use client'
+
+import { useState } from 'react'
 import styles from './ReservaForm.module.css'
 
+interface FormData {
+  name: string
+  email: string
+  phone: string
+  date: string
+  time: string
+  guests: string
+  message: string
+}
+
 export default function ReservaForm() {
+  const [formData, setFormData] = useState<FormData>({
+    name: '',
+    email: '',
+    phone: '',
+    date: '',
+    time: '',
+    guests: '',
+    message: ''
+  })
+  
+  const [isLoading, setIsLoading] = useState(false)
+  const [message, setMessage] = useState('')
+  const [messageType, setMessageType] = useState<'success' | 'error' | ''>('')
+
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
+    const { name, value } = e.target
+    setFormData(prev => ({
+      ...prev,
+      [name]: value
+    }))
+  }
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault()
+    
+    // Resetear missatges anteriors
+    setMessage('')
+    setMessageType('')
+    setIsLoading(true)
+
+    try {
+      const response = await fetch('/api/send-reservation', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData),
+      })
+
+      const result = await response.json()
+
+      if (response.ok) {
+        setMessage('Reserva enviada correctament! Rebràs un correu de confirmació aviat.')
+        setMessageType('success')
+        // Resetear el formulari
+        setFormData({
+          name: '',
+          email: '',
+          phone: '',
+          date: '',
+          time: '',
+          guests: '',
+          message: ''
+        })
+      } else {
+        setMessage(result.error || 'Hi ha hagut un error. Si us plau, torna-ho a intentar.')
+        setMessageType('error')
+      }
+    } catch (error) {
+      console.error('Error:', error)
+      setMessage('Hi ha hagut un error de connexió. Si us plau, torna-ho a intentar.')
+      setMessageType('error')
+    } finally {
+      setIsLoading(false)
+    }
+  }
+
   return (
     <div className={styles.formContainer}>
-      <form className={styles.reservationForm}>
+      <form className={styles.reservationForm} onSubmit={handleSubmit}>
         <div className={styles.formGroup}>
           <label htmlFor="name" className={styles.formLabel}>Nom complet</label>
           <input
             type="text"
             id="name"
             name="name"
+            value={formData.name}
+            onChange={handleChange}
             className={styles.formInput}
             required
           />
@@ -21,6 +103,8 @@ export default function ReservaForm() {
             type="email"
             id="email"
             name="email"
+            value={formData.email}
+            onChange={handleChange}
             className={styles.formInput}
             required
           />
@@ -32,6 +116,8 @@ export default function ReservaForm() {
             type="tel"
             id="phone"
             name="phone"
+            value={formData.phone}
+            onChange={handleChange}
             className={styles.formInput}
             required
           />
@@ -44,7 +130,10 @@ export default function ReservaForm() {
               type="date"
               id="date"
               name="date"
+              value={formData.date}
+              onChange={handleChange}
               className={styles.formInput}
+              min={new Date().toISOString().split('T')[0]}
               required
             />
           </div>
@@ -54,6 +143,8 @@ export default function ReservaForm() {
             <select
               id="time"
               name="time"
+              value={formData.time}
+              onChange={handleChange}
               className={styles.formInput}
               required
             >
@@ -81,6 +172,8 @@ export default function ReservaForm() {
             <select
               id="guests"
               name="guests"
+              value={formData.guests}
+              onChange={handleChange}
               className={styles.formInput}
               required
             >
@@ -104,14 +197,33 @@ export default function ReservaForm() {
             id="message"
             name="message"
             rows={4}
+            value={formData.message}
+            onChange={handleChange}
             className={styles.formTextarea}
             placeholder="Al·lèrgies, celebracions especials, preferències..."
           ></textarea>
         </div>
         
-        <button type="submit" className={styles.submitButton}>
-          Enviar reserva
+        <button 
+          type="submit" 
+          className={styles.submitButton}
+          disabled={isLoading}
+        >
+          {isLoading ? (
+            <span className={styles.loading}>
+              <span className={styles.spinner}></span>
+              Enviant...
+            </span>
+          ) : (
+            'Enviar reserva'
+          )}
         </button>
+
+        {message && (
+          <div className={`${styles.message} ${messageType === 'success' ? styles.successMessage : styles.errorMessage}`}>
+            {message}
+          </div>
+        )}
       </form>
     </div>
   )

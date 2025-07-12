@@ -40,11 +40,16 @@
 .processCard {
   text-align: center;
   padding: 2rem;
-  transition: transform 0.3s ease;
+}
+
+.eventCard {
+  text-align: center;
+  margin: 0 2rem;
+  transition: transform 0.4s ease-in-out;
 }
 
 .eventCard:hover {
-  transform: translateY(-5px);
+  transform: translateY(-8px);
 }
 
 .eventImage {
@@ -53,7 +58,7 @@
   object-fit: cover;
   border: 2px solid #dc2626;
   margin-bottom: 2rem;
-  transition: border-color 0.3s ease;
+  transition: border-color 0.5s ease;
 }
 
 .eventCard:hover .eventImage {
