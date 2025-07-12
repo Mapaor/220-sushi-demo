@@ -48,10 +48,21 @@
   object-fit: cover;
   border: 2px solid #dc2626;
   filter: none;
+  transition: transform 0.4s ease-in-out, border-color 0.4s ease-in-out;
+}
+
+.aboutImage:hover {
+  transform: translateY(-12px);
+  border-color: #000000;
 }
 
 .aboutContent {
   padding: 2rem;
+  transition: transform 0.4s ease-in-out;
+}
+
+.aboutContent:hover {
+  transform: translateY(-12px);
 }
 
 .aboutHeader {

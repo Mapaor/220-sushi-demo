@@ -112,9 +112,11 @@ export async function POST(request: NextRequest) {
             
             <p style="margin-bottom: 20px;">Ens posarem en contacte amb tu aviat per confirmar la disponibilitat.</p>
             
-            <div style="background-color: #c41e3a; color: white; padding: 15px; border-radius: 8px; text-align: center; margin: 20px 0;">
-              <p style="margin: 0; font-weight: bold;">Si tens alguna pregunta, no dubtis en contactar-nos!</p>
-            </div>
+            <a href="mailto:${process.env.CONTACT_EMAIL || process.env.ZOHO_EMAIL}" style="text-decoration: none;">
+              <div style="background-color: #c41e3a; color: white; padding: 15px; border-radius: 8px; text-align: center; margin: 20px 0; cursor: pointer; transition: background-color 0.3s;">
+                <p style="margin: 0; font-weight: bold;">Si tens alguna pregunta, no dubtis en contactar-nos!</p>
+              </div>
+            </a>
             
             <div style="text-align: center; margin-top: 30px;">
               <p style="color: #666; font-size: 14px;">Gràcies per triar 220 Sushi</p>

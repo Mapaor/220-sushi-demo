@@ -64,7 +64,8 @@ export default function ContactSection() {
                 </div>
 
               {/* Adreça */}
-              <div className={`${styles.infoItem} ${styles.addressItem}`}>
+              <div className={styles.separador}></div>
+              <div className={`${styles.addressItem}`}>
                 <h3 className={styles.infoTitle}>Adreça</h3>
                 <p className={styles.infoText}>Carrer Major, 30, 17220 Sant Feliu de Guíxols, Girona</p>
               </div>
@@ -109,15 +110,17 @@ export default function ContactSection() {
                 </a>
               </div>
             </div>
-            
-            <div className={styles.contactItem}>
+
+            <div className={`${styles.contactItem} ${styles.notesContainer}`}>
               <h3 className={styles.contactTitle}>Notes importants</h3>
+              <div className={`${styles.notesItem}`}>
               <ul className={styles.notesList}>
                 <li>Les reserves es confirmen per telèfon o correu</li>
                 <li>Política de cancel·lació: 24h d&apos;anticipació</li>
                 <li>Grups de més de 6 persones, contacteu directament</li>
                 <li>Menús especials disponibles per a grups</li>
               </ul>
+              </div>
             </div>
           </div>
         </div>

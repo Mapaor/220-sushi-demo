@@ -43,6 +43,11 @@
   height: 400px;
   border: 2px solid #dc2626;
   overflow: hidden;
+  transition: transform 0.4s ease-in-out;
+}
+
+.mapContainer:hover {
+  transform: translateY(-12px);
 }
 
 .mapIframe {
@@ -80,6 +85,20 @@
 .infoItemHorari {
   padding: 1rem 0;
   padding-bottom: 0rem;
+  transition: transform 0.4s ease-in-out;
+}
+
+.infoItemHorari:hover {
+  transform: translateY(-12px);
+}
+
+.addressItem{
+  padding: 1rem 0;
+  transition: 0.4s ease-in-out;
+}
+
+.addressItem:hover {
+  transform: translateY(-12px);
 }
 
 .infoTitle {
@@ -98,8 +117,13 @@
 .addressItem {
   padding: 1.5rem 0;
   padding-top: 2.1rem;
-  border-top: 1.7px solid #dc2626;
   margin-top: 0;
+}
+
+.separador {
+  border-top: 1.7px solid #dc2626;
+  margin-bottom: 0;
+  margin-top: 0.5rem;
 }
 
 /* Reservation section styles */
@@ -174,6 +198,20 @@
   transform: translateX(5px);
 }
 
+.contactText {
+  color: #dc2626;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  padding: 0.25rem 0;
+}
+
+.contactText:hover {
+  color: #b91c1c;
+  text-decoration: underline;
+  transform: translateX(5px);
+}
+
 .notesList {
   list-style: none;
   padding: 0;
@@ -193,6 +231,18 @@
   position: absolute;
   left: 0;
   font-weight: bold;
+}
+
+.notesItem{
+  transition: transform 0.4s ease-in-out;
+}
+
+.notesItem:hover {
+  transform: translateX(5px);
+}
+
+.notesContainer {
+  margin-top: -1rem;
 }
 
 /* Mobile responsive */
